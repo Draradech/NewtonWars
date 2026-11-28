@@ -37,8 +37,8 @@ void help(void)
    printf("\n");
    printf("Debug options\n");
    printf(" debug         debug output, default: 0\n");
-   printf(" fastmode      render only every 100th frame, default: 0\n");
-   printf(" throttle      delay for every step in ms, default: 0.0\n");
+   printf(" fastmode      run unpaced, render only every 100th step, default: 0\n");
+   printf(" throttle      slow motion: run one step every n ms, default: 0\n");
    printf("\n");
 }
 
