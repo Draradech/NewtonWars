@@ -170,7 +170,7 @@ static void drawPlayers()
 
       x = (p % 6) * uiW / MIN(conf.maxPlayers, 6) + 3.0;
       y = 4 * 24.0;
-      if (p / 6) y = uiH - 3.0 - 24.0;
+      if (p / 6) y = uiH - 3.0 - 2 * 24.0;
       if(pl->extrapoints)
       {
          sprintf(buffer, "+%d if killed", pl->extrapoints);
